@@ -1,0 +1,4 @@
+*.log
+/.nx/
+**/dist/
+**/node_modules/

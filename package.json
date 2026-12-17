@@ -1,0 +1,32 @@
+{
+  "name": "@groton/nextjs",
+  "private": true,
+  "homepage": "https://github.com/groton-school/nextjs#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/groton-school/nextjs.git"
+  },
+  "author": {
+    "name": "Seth Battis",
+    "email": "sbattis@groton.org"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "run-s build:*",
+    "build:compile": "lerna run build",
+    "build:paths": "monorepo-package-paths -f --author --homepage --repository",
+    "release": "run-s release:*",
+    "release:build": "lerna run --concurrency 1 release",
+    "release:git": "git push --follow-tags",
+    "release:login": "require-pnpm-auth",
+    "release:publish": "pnpm publish -r --access public"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@battis/commit": "^0.0.12",
+    "@battis/eslint": "^3.0.10",
+    "@battis/monorepo": "^1.1.1",
+    "@battis/prettier": "^2.0.13",
+    "lerna": "^10.1.3"
+  }
+}
