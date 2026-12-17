@@ -1,0 +1,48 @@
+{
+  "name": "@groton/nextjs-veracross-portal",
+  "version": "0.0.0",
+  "homepage": "https://github.com/groton-school/nextjs/tree/main/packages/veracross-portal#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/groton-school/nextjs.git",
+    "directory": "packages/veracross-portal"
+  },
+  "author": {
+    "name": "Seth Battis",
+    "email": "sbattis@groton.org"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "run-s build:*",
+    "build:clean": "del ./dist",
+    "build:css": "copy './src/**/*.css' ./dist",
+    "build:compile": "tsc",
+    "prepack": "run-s build",
+    "release": "commit-and-tag-version --noBumpWhenEmptyChanges"
+  },
+  "devDependencies": {
+    "@battis/workspace": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "@types/react": "catalog:peers",
+    "@types/react-dom": "catalog:peers",
+    "copy": "^0.3.2",
+    "del-cli": "catalog:dev",
+    "npm-run-all": "catalog:dev",
+    "typescript": "catalog:dev"
+  },
+  "peerDependencies": {
+    "next": "catalog:peers",
+    "react": "catalog:peers",
+    "react-dom": "catalog:peers"
+  }
+}

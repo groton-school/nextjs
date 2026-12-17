@@ -1,0 +1,5 @@
+{
+  "path": ".",
+  "tag-prefix": "veracross-portal/",
+  "releaseCommitMessageFormat": "chore: @groton/nextjs-veracross-portal@{{currentTag}}"
+}

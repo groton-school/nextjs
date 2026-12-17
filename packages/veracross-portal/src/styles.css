@@ -1,0 +1,62 @@
+body {
+  font-family: 'SourceSansPro', 'Source Sans Pro', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  margin: 0;
+  overflow-x: hidden;
+  padding: 0;
+}
+
+.vx-nav {
+  background: #a6093d;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  height: 80px;
+  position: relative;
+  z-index: 100;
+}
+
+.vx-nav .vx-system-nav {
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  height: 35px;
+  line-height: 35px;
+  padding: 0 10px;
+  position: relative;
+  text-align: center;
+}
+
+.vx-nav .vx-portal-nav {
+  -ms-flex-line-pack: center;
+  align-content: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  height: 45px;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  line-height: 45px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.app-container {
+  position: relative;
+  max-width: 1000px;
+  min-height: 370px;
+  margin: 30px auto;
+  padding: 15px;
+  padding-bottom: 30px;
+  background: #fff;
+  z-index: 5;
+}
+
+.app-container h1 {
+  line-height: 50px;
+  font-size: 1.15rem;
+  display: block;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}

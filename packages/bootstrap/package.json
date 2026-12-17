@@ -30,8 +30,8 @@
     "@battis/workspace": "catalog:dev",
     "@types/bootstrap": "^5.2.11",
     "@types/node": "catalog:dev",
-    "@types/react": "^19.3.4",
-    "@types/react-dom": "^19.3.0",
+    "@types/react": "catalog:peers",
+    "@types/react-dom": "catalog:peers",
     "del-cli": "catalog:dev",
     "npm-run-all": "catalog:dev",
     "typescript": "catalog:dev"

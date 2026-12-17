@@ -6,7 +6,9 @@ catalogs:
   peers:
     next: 16.x
     react: 19.x
+    '@types/react': ^19.3.4
     react-dom: 19.x
+    '@types/react-dom': ^19.3.0
   dev:
     '@battis/workspace': ^0.0.14
     '@tsconfig/node-lts': ^24.0.1
