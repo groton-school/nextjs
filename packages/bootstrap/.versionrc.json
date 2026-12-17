@@ -1,0 +1,5 @@
+{
+  "path": ".",
+  "tag-prefix": "bootstrap/",
+  "releaseCommitMessageFormat": "chore: @groton/nextjs-bootstrap@{{currentTag}}"
+}
