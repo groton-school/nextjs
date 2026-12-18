@@ -1,6 +1,8 @@
-import './style.css';
+import { URLString } from '@battis/descriptive-types';
 
-export type Props = { background?: string };
+import './styles.css';
+
+export type Props = { background?: URLString | URL };
 
 export function Background({
   background = 'https://picsum.photos/1200/800'
