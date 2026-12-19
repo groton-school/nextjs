@@ -1,6 +1,9 @@
 packages:
+  - example
   - packages/*
 allowBuilds:
+  sharp: false
+  unrs-resolver: false
   nx: true
 catalogs:
   peers:

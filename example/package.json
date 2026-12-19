@@ -1,0 +1,39 @@
+{
+  "name": "example",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://github.com/groton-school/nextjs/tree/main/example#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/groton-school/nextjs.git",
+    "directory": "example"
+  },
+  "author": {
+    "name": "Seth Battis",
+    "email": "sbattis@groton.org"
+  },
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "eslint",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@groton/nextjs-bootstrap": "workspace:*",
+    "@groton/nextjs-veracross-portal": "workspace:*",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@battis/eslint": "^3.0.10",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.3",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@12.30.1"
+}

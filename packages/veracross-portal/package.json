@@ -25,12 +25,13 @@
   "scripts": {
     "build": "run-s build:*",
     "build:clean": "del ./dist",
-    "build:css": "copy './src/**/*.css' ./dist",
+    "build:png": "copy './src/**/*.png' ./dist",
     "build:compile": "tsc",
     "prepack": "run-s build",
     "release": "commit-and-tag-version --noBumpWhenEmptyChanges"
   },
   "devDependencies": {
+    "@battis/descriptive-types": "^0.3.4",
     "@battis/workspace": "catalog:dev",
     "@types/node": "catalog:dev",
     "@types/react": "catalog:peers",
