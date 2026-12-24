@@ -1,4 +1,5 @@
 *.log
 /.nx/
+**/.turbo/
 **/dist/
 **/node_modules/
