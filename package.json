@@ -23,10 +23,9 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@battis/commit": "^0.0.12",
-    "@battis/eslint": "^3.0.10",
-    "@battis/monorepo": "^1.1.1",
-    "@battis/prettier": "^2.0.13",
-    "lerna": "^10.1.3"
+    "@battis/commit": "^1.0.0",
+    "@battis/eslint": "catalog:dev",
+    "@battis/monorepo": "^1.1.2",
+    "@battis/prettier": "^2.0.13"
   }
 }

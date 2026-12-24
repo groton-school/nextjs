@@ -31,7 +31,7 @@
     "release": "commit-and-tag-version --noBumpWhenEmptyChanges"
   },
   "devDependencies": {
-    "@battis/descriptive-types": "^0.3.4",
+    "@battis/descriptive-types": "^1.0.0",
     "@battis/workspace": "catalog:dev",
     "@types/node": "catalog:dev",
     "@types/react": "catalog:peers",

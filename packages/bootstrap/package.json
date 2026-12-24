@@ -37,8 +37,8 @@
     "typescript": "catalog:dev"
   },
   "peerDependencies": {
-    "bootstrap": "^5.3.9",
-    "bootstrap-icons": "^1.13.2",
+    "bootstrap": "5.x",
+    "bootstrap-icons": "1.x",
     "next": "catalog:peers",
     "react": "catalog:peers",
     "react-dom": "catalog:peers"
