@@ -13,8 +13,6 @@ catalogs:
     react-dom: 19.x
     '@types/react-dom': ^19.3.0
   dev:
-    '@battis/descriptive-types': ^1.0.0
-    '@battis/eslint': ^3.0.10
     '@battis/workspace': ^0.0.14
     '@tsconfig/node-lts': ^24.0.1
     '@types/node': ^24.19.5
